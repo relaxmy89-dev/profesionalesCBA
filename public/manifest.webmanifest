@@ -1,0 +1,32 @@
+{
+  "name": "Presupuesto Ya",
+  "short_name": "Presupuesto Ya",
+  "description": "Encontrá profesionales de confianza en Córdoba",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#16a34a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icons.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icons.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": ["business", "utilities"],
+  "shortcuts": [
+    {
+      "name": "Registrarse",
+      "url": "/register",
+      "description": "Registrate como profesional"
+    }
+  ]
+}
